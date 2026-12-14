@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.env
+transcripts/
+Transcripts/
+_transcripts_backup_*/
+data/
+logs/
+state.json
+*.db
+*.db-shm
+*.db-wal
+*.zip
+*.log
+*.mp4
+# служебное/мусор
+.DS_Store
+logggs.txt
+stuff/
+# записи встреч, аудио, кадры, расшифровки — только на этой машине
+materials/
+# сертификат и ключ nginx — только на ВМ
+nginx/certs/*
+!nginx/certs/README.txt

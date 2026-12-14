@@ -1,0 +1,11 @@
+# большие бинарники и рабочие данные
+*.mp4
+.venv/
+__pycache__/
+dataset/
+model.pt
+*.log
+_scan_*.txt
+_dev_frames/
+_scan_frames/
+.env

@@ -1,0 +1,7 @@
+requests>=2.31
+# Tag/Mattermost-бот (bot.py):
+flask>=3.0
+websockets>=12.0
+# ffmpeg статическим бинарём (asr.py режет аудио на куски). Ставим из PyPI, а не
+# apt: не нужен доступ к deb.debian.org.
+imageio-ffmpeg>=0.5.0
